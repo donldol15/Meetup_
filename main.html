@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./main.css">
+  <link rel="preconnect" href="https://rsms.me/">
+  <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+</head>
+
+<body>
+  <header>
+    <div class="logo">
+      <a href="./index.html"><img src="./img/logo.jpg" alt="#" /></a>
+    </div>
+
+    <div class="seurch">
+      <div class="left">
+        <img src="./img/search (1).png" alt="#" />
+        <input type="text" placeholder="Search events" />
+      </div>
+      <div class="line"></div>
+      <div class="right">
+        <input class="inp_right" type="text" placeholder="Mountain View, CA" />
+        <button>
+          <img src="./img/search.png" alt="#" style="width: 20px; height: 20px" />
+        </button>
+      </div>
+    </div>
+
+    <div class="register">
+      <div class="language">
+        <img style="margin: 0 0 0 0;" src="./img/peac.jpg" alt="#" />
+        <p>English</p>
+      </div>
+      <div class="log_in">
+        <a href="#">Log in</a>
+      </div>
+      <div class="sign_up">
+        <button>Sign up</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <h1>Events near New York, NY</h1>
+    <div class="cont">
+      <p>Find events near</p>
+      <h2>New York, NY</h2>
+    </div>
+  </div>
+
+  <div class="tabs">
+    <span class="tab_active">Events</span>
+  </div>
+
+
+
+
+  <div class="all_filters">
+    <div class="filters">
+
+      <div class="custom-select" data-f="type">
+        <div class="selected">Any type</div>
+        <div class="options">
+          <div data-value="any">Any type</div>
+          <div data-value="online">Online</div>
+          <div data-value="offline">Offline</div>
+        </div>
+
+        <select data-f="type" hidden>
+          <option value="any">Any type</option>
+          <option value="online">Online</option>
+          <option value="offline">Offline</option>
+        </select>
+      </div>
+
+      <div class="custom-select" data-f="distance">
+        <div class="selected">Any distance</div>
+        <div class="options">
+          <div data-value="any">Any distance</div>
+          <div data-value="5">5 km</div>
+          <div data-value="10">10 km</div>
+          <div data-value="25">25 km</div>
+          <div data-value="50">50 km</div>
+          <div data-value="75">75 km</div>
+          <div data-value="100">100 km</div>
+        </div>
+
+        <select data-f="distance" hidden>
+          <option value="any">Any distance</option>
+          <option value="5">5 km</option>
+          <option value="10">10 km</option>
+          <option value="25">25 km</option>
+          <option value="50">50 km</option>
+          <option value="75">75 km</option>
+          <option value="100">100 km</option>
+        </select>
+      </div>
+
+      <div class="custom-select" data-f="category">
+        <div class="selected">Any category</div>
+        <div class="options">
+          <div data-value="any">Any category</div>
+          <div data-value="social activities">Social Activities</div>
+          <div data-value="hobbies and passions">Hobbies and Passions</div>
+          <div data-value="health and wellbeing">Health and Wellbeing</div>
+          <div data-value="business">Business</div>
+          <div data-value="technology">Technology</div>
+        </div>
+
+        <select data-f="category" hidden>
+          <option value="any">Any category</option>
+          <option value="social activities">Social Activities</option>
+          <option value="hobbies and passions">Hobbies and Passions</option>
+          <option value="health and wellbeing">Health and Wellbeing</option>
+          <option value="business">Business</option>
+          <option value="technology">Technology</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <div class="map-preview">
+    <iframe src="https://www.google.com/maps?q=40.712776,-74.005974&z=14&output=embed" loading="lazy" width="350"
+      height="285" style="border:0;" loading="lazy">
+    </iframe>
+
+    <a class="map-button" href="https://maps.google.com/?q=40.712776,-74.005974" target="_blank">
+      Browse in map ↗
+    </a>
+  </div>
+
+
+
+
+  <div class="all_events">
+    <div class="events" data-type="online" data-distance="5" data-category="hobbies and passions">
+      <div class="card">
+        <img src="./img3/event_518898207.webp.jpg" alt="#">
+      </div>
+      <div class="info">
+        <p>Wed, Mar 13 · 11:30 PM UTC</p>
+        <p>All Nations - Manhattan Missions Church Bible Study</p>
+        <p>Hobbies and Passions (5 km)</p>
+      </div>
+    </div>
+
+    <div class="events" data-type="online" data-distance="25" data-category="hobbies and passions">
+      <div class="card">
+        <img src="./img3/event_519218942.webp.jpg" alt="#">
+      </div>
+      <div class="info">
+        <p>Sat, Mar 23 · 3:00 PM UTC</p>
+        <p>INFJ Personality Type - Coffee Shop Meet & Greet</p>
+        <p>Hobbies and Passions (25 km)</p>
+        <p>99 attendees</p>
+      </div>
+    </div>
+
+    <div class="events" data-type="online" data-distance="50" data-category="technology">
+      <div class="card">
+        <img src="./img3/event_519111663.webp.jpg" alt="#">
+      </div>
+      <div class="info">
+        <p>Wed, Mar 13 · 11:30 PM UTC</p>
+        <p>NYC AI Users - AI Tech Talks, Demo & Social: RAG<br>
+          Search and Customer Experience</p>
+        <p>Technology (50 km)</p>
+        <p>43 attendees</p>
+      </div>
+    </div>
+
+    <div class="events" data-type="offline" data-category="technology">
+      <div class="card">
+        <img src="./img3/Link (5).jpg" alt="#">
+      </div>
+      <div class="info">
+        <p>Wed, Mar 13 · 11:30 PM UTC</p>
+        <p>Book 40+ Appointments Per Month Using AI and<br>
+          Automation</p>
+        <p>Technology</p>
+      </div>
+    </div>
+
+    <div class="events" data-type="offline" data-category="hobbies and passions">
+      <div class="card">
+        <img src="./img3/div.ml-3.jpg" alt="#">
+      </div>
+      <div class="info">
+        <p>Wed, Mar 13 · 11:00 PM UTC</p>
+        <p>Dump writing group weekly meetup</p>
+        <p>Hobbies and Passions</p>
+        <p>77 attendees</p>
+      </div>
+    </div>
+
+    <div class="events" data-type="offline" data-category="hobbies and passions">
+      <div class="card">
+        <img src="./img3/div.ml-3 (1).jpg" alt="#">
+      </div>
+      <div class="info">
+        <p>Thu, Mar 14 · 11:00 PM UTC</p>
+        <p>Over 40s, 50s, & 60s Senior Singles Chat, Meet &<br>
+          Dating Community</p>
+        <p>Hobbies and Passions</p>
+        <p>140 attendees</p>
+      </div>
+    </div>
+  </div>
+
+
+  <footer class="footer">
+    <div class="all_footer"></div>
+    <div class="footer-top">
+
+      <div class="line2"></div>
+    </div>
+
+
+
+    <footer class="footer">
+      <div class="footer-container">
+
+        <div class="footer-top">
+          <span>Create your own Meetup group.</span>
+          <button class="cta-btn">Get Started</button>
+        </div>
+
+        <div class="line2"></div>
+
+        <div class="footer-content">
+          <div class="footer-column">
+            <h4>Your Account</h4>
+            <a href="#">Sign up</a>
+            <a href="#">Log in</a>
+            <a href="#">Help</a>
+            <a href="#">Become an Affiliate</a>
+          </div>
+
+          <div class="footer-column">
+            <h4>Discover</h4>
+            <a href="#">Groups</a>
+            <a href="#">Calendar</a>
+            <a href="#">Topics</a>
+            <a href="#">Cities</a>
+            <a href="#">Online Events</a>
+            <a href="#">Local Guides</a>
+            <a href="#">Make Friends</a>
+          </div>
+
+          <div class="footer-column">
+            <h4>Meetup</h4>
+            <a href="#">About</a>
+            <a href="#">Blog</a>
+            <a href="#">Meetup Pro</a>
+            <a href="#">Careers</a>
+            <a href="#">Apps</a>
+            <a href="#">Podcast</a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="socials">
+            <p>Follow us</p>
+            <div class="icons">
+              <a href="#"><img src="./follow/facebook.png"></a>
+              <a href="#"><img src="./follow/twitter.png"></a>
+              <a href="#"><img src="./follow/youtube.png"></a>
+              <a href="#"><img src="./follow/instagram.png"></a>
+              <a href="#"><img src="./follow/tiktok-svgrepo-com.svg"></a>
+            </div>
+          </div>
+
+          <div class="stores">
+            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg">
+          </div>
+        </div>
+
+        <div class="footer-legal">
+          <span>© 2024 Meetup</span>
+          <div class="legal-links">
+            <a href="#">Terms of Service</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Do Not Sell or Share My Personal Data</a>
+            <a href="#">Cookie Policy</a>
+            <a href="#">Help</a>
+          </div>
+        </div>
+
+      </div>
+    </footer>
+
+
+    < <script src="script.js">
+      </script>
+</body>
+
+</html>
